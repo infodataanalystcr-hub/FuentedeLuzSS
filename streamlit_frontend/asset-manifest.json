@@ -1,0 +1,32 @@
+{
+  "release": "2026.11.27",
+  "files": {
+    "assets/AcademicResultsView-DTpR9qfD.js": "238470f3dec47561737a1b99311b5cd1bca2886539dc80d148f41fdb388633f8",
+    "assets/AccountView-C9uEGCAG.js": "045951bb0a41d182c9e82078b9ee32ef5f950d2293bd0be7e0f4dcd5ccd1486c",
+    "assets/AccountView-DUVjlFDJ.css": "b7cd322c9c98722f4c571a9853505f53f3797434a367753604276354f2687ac4",
+    "assets/AutoLessonsView-CdKUBSBR.js": "98ecdcbcec0cc595712a3c34ba8182d1af6a6cc8d81119089358c4587fddbb5c",
+    "assets/BookPricesView-bOZoPUbR.js": "691f6ca72e3ac4bf980d1f4e106b5fd78436077a79f090b7d108e05939c949c4",
+    "assets/ChurchesView-4yyyLGP_.js": "10c94cdb9b4a2eecb92d09d349a4bf8ebabd027e8310c2e5b2e6136af52bd6b6",
+    "assets/ChurchesView-BgK46AU9.css": "36861a8434f988a8ea80a30d33fb8dfd9e5607babc414a6fe9df968e217b86e6",
+    "assets/ImportsView-8KJmuXVL.js": "3be21bf3c27c8344b700f3ded1f70d6a854c5852f2364c516f3de92d3017bca1",
+    "assets/ImportsView-BZE_ytR4.css": "3a7d15c00729a05a1f8ca39d5160af61cf0f05ae839502b44727cb07ed44493c",
+    "assets/MaintenanceView-BqrY-7Wu.js": "9958c939f509e6610af67e2a71f20791d9647782341834a9359eced394f43a28",
+    "assets/MaintenanceView-DxxDUInj.css": "262dd8596d411bc83fd31e1b95422da97d4aaa737f6d7757f262b946a3b0324b",
+    "assets/OperationsView-Ca-rcGeG.js": "6608d6279e99644d3a6a7190c598e933902962b06f0f03d7267ed3f11de7ebd6",
+    "assets/OperationsView-QN8vkDlG.css": "3bd24346cc57ed20ee6c7daefc71626aa93126e4f23573e59d2ff351d6e76c82",
+    "assets/PermissionsView-30A5U8j1.js": "6d14af49455661cea612c520279f5d0f647df30440efc73977d2545fc0809eca",
+    "assets/ReportsView-Dwox5azL.js": "cc11240766b4fc6a3dd33f141852bcbaa412520160fe918a4f6bc75a4a574620",
+    "assets/StudentRecordsView-Da6M7lBd.css": "1c587388646f72500d8d10cf297083456fb17beecc2de29d625e60f33145a80f",
+    "assets/StudentRecordsView-DmZ0trkd.js": "d909bb17954e071e2296d386a0763c5f81441be05e4101a9cbb0c1d3ab90c18a",
+    "assets/UsersView-B7amDTe9.js": "4269b30d776ae9897169cdbd8c581111ac0ff6dcc4ec2bf75441c41409f9a330",
+    "assets/UsersView-DjGF2dgT.css": "50624b8c96f1c0e681cab8d8779bad7160d0e84d02735c3c54c7d0c2e8f8e647",
+    "assets/catalog-package-BnhPEXeQ.css": "6926164f492890914ff5990d19267ce371575c43f5980f0a35d60e31a1fd75da",
+    "assets/download-CyRW7Ah1.js": "a0d90f62934a8084ba74677947e676e3e6a1bdf7e0ee7aad27fc4b7ed4a41e67",
+    "assets/index-D0RmH5mQ.css": "3d7815e589d58dc773c743058af2aa84cf11a563dd96869885b7657d48c60109",
+    "assets/index-DU31KD0Z.js": "4e6e6afcb6efe6668702fa6e6f5b763010faef8ed45fc8eeae33920ed7d911a0",
+    "assets/refresh-cw-CDanv9DC.js": "98d2e078604d569b2477426a55e7348a09c84c2267186d8698676a390ec9591b",
+    "assets/results-reports-BV1QZ_X8.js": "aa6d6ceda7f6f9f26b6b1d1f44b32ddc49011b498aff2d827a7b9f5ca9ba252c",
+    "assets/results-reports-D2pudURs.css": "ceac96736ee0fd5673dae39d6ec7655b56607f89a75624df98004411ae4bf4eb",
+    "assets/streamlitBridge-wk9qstft.js": "049e2c4eed0262e4741be4ff847f32f40ec6106b5aa03c5d0d7d89e30e66f48d"
+  }
+}
